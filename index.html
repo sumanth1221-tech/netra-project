@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header portion of the page-->
+    <header class="top-header">
+        <div class="banner">
+            <!-- Logo-->
+            <div class="logo">
+                N
+            </div>
+            <div>
+                <h1> NETRA </h1>
+                <p>ROBOT MiSSION CONTROL</p>
+            </div>
+        </div>
+
+        <!-- Navigation bar-->
+        <nav class="navbar">
+            <a href="#">Dashboard</a>
+            <a href="#">Telemetry</a>
+            <a href="#">Fleet</a>
+            <a href="#">Alerts</a>
+        </nav>
+
+<!---===================================================-->>>
+        <div style="
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: black;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: Arial;
+    z-index: 9999;
+">
+    Welcome dude! 😂<br>
+    How was your life without PS5 and GTA 6?
+</div>
+
+
+      <div style="
+    position: fixed;
+    top: 350px;
+    right: 600px;
+    background-color: #16a34a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: Arial;
+    font-weight: bold;
+    z-index: 9999;
+">
+    Naku oka ₹500 PhonePe chey ra! 😂💸
+</div>
+<!---===================================================-->>>
+        <!-- System time-->
+        <div class="system-time">
+            <span class="online-dot"></span> 
+            <span>SYSTEM ONLINE</span> 
+            <strong id="clock">--:--:--</strong>
+        </div>
+
+        <div class="Dispatch-button">
+            <button>+DISPATCH MISSION</button>
+        </div>
+    </header>
+
+    <div style="
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1C2B1C;
+    color: #A8C66C;
+    padding: 15px 25px;
+    border: 1px solid #A8C66C;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+">
+    <label>
+        <input type="checkbox">
+        I AM A HUMAN 
+    </label>
+</div>
+
+    <!-- ================= MAIN DASHBOARD ================= --> 
+     <main class="page"> 
+        <!-- ================= KPI CARDS ================= --> <!-- Displays important fleet statistics --> 
+         <section class="kpi-grid"> 
+            <article class="kpi-card"> 
+                <span>ROVERS ONLINE</span> 
+                <h2 id="online-count">6 / 6</h2> 
+                <p>Active rover units</p> 
+            </article> 
+            <article class="kpi-card"> 
+                <span>AVERAGE BATTERY</span>
+                <h2 id="average-battery">76%</h2> 
+                <p>Fleet battery level</p> 
+            </article> 
+            <article class="kpi-card"> 
+                <span>OPEN ALERTS</span> 
+                <h2 id="alert-count">0</h2> 
+                <p>Requires attention</p> 
+            </article> 
+            <article class="kpi-card"> 
+                <span>DISTANCE TODAY</span> 
+                <h2 id="distance">13.6 km</h2> 
+                <p>Total simulated distance</p> 
+            </article> 
+
+            <footer class="footer"> 
+                <h3>NETRA Robot Monitoring System</h3>
+            </footer>
+        </section>
+        <!-- more sections are added here in later parts --> 
+    </main>
+    
+    <script src="script.js">  </script>
+</body>
+</html
